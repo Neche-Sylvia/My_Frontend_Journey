@@ -1,0 +1,117 @@
+body{
+    background-color: black;
+    color: white;
+    padding: 2%;
+}
+
+hr{
+  border: none;           
+  height: 0.4px;            
+  background-color: rgb(81, 80, 80); 
+}
+
+#message{
+    display: flex;
+    /* justify-content:space-evenly; */
+}
+
+#message p{
+line-height: 1.5;
+border: 2px solid rgb(81, 80, 80);
+width:27%;
+height: 90px;
+border-radius: 15px;
+padding: 1.5%;
+margin-right: auto;
+}
+
+.class br{
+  margin-bottom: 1px;  
+}
+
+#foryou{
+  position: relative;
+  border: 2px solid rgb(81, 80, 80);
+  border-radius: 15px;
+  padding: 1.5%;
+  display: flex;
+  gap: 20px;
+  height: 100px;
+}
+
+#foryou #cross{
+  width: 19px;
+  height: 19px;
+  position: absolute;
+  top: 3%;
+  right: 2%;
+}
+
+#rdimage{
+  width: 7%;
+}
+
+#side{
+  top: 10;
+  padding: 5px;
+  /* border: 1px solid white; */
+  margin-top: -12px;
+}
+
+#status{
+  border: 1.5px solid black;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  outline: 1.5px solid rgb(81, 80, 80);
+}
+
+#combine{
+  margin-bottom: 5px;
+}
+
+.close{
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+
+.radius{
+  background-color: white;
+  font-size: 11px;
+  font-weight: bold;
+  color: black;
+  padding: 7px;
+  border: none;
+  width: 74px;
+  text-align: center;
+  border-radius: 40px;
+}
+
+.combo{
+  margin-top: 19px;
+  margin-bottom: 3px;
+}
+
+.togerther{
+  display: flex;
+  gap:70px;
+  padding: 1.5%;
+  /* border: 1px solid white; */
+  position: relative;
+}
+
+.togerther p{
+  /* border: 1px solid white; */
+  margin-top: -4px; 
+}
+
+#greendot{
+  background-color: rgb(169, 254, 41);
+  border:0.4px solid rgb(169, 254, 41);
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  top: 40%;
+  right: 0.3%;
+}

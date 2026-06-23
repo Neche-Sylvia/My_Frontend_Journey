@@ -1,0 +1,144 @@
+
+main{
+    width: 80%;
+    box-shadow: 0px 0px 15px 10px #d3d3d3;
+    background-image: linear-gradient(to top right, white, rgba(250, 250, 250, 0), rgb(245, 245, 245), rgba(240, 240, 240, 0.4));
+    margin: auto;
+    position: relative;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    /* font-weight: 900px !important; */
+    font-size: 40px;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+    word-spacing: normal;
+}
+
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#note{
+    font-size: 9px;
+    margin-bottom: 40px;
+    line-height: 14px;
+}
+
+#see{
+    width: 95px;
+    padding: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+}
+
+.section{
+    display: flex;
+}
+
+#section1{
+    position: absolute;
+    /* margin: 4px; */
+    padding: 6px;
+    top: 25%;
+    left: 4%;
+}
+
+#content{
+    height: 590px;
+    /* border: 1px solid black; */
+    /* display: flex;
+    flex-direction: column; */
+}
+
+#menubar{
+    position: absolute;
+    top: 6%;
+    left: 4%;
+}
+
+#icons{
+    position: absolute;
+    display: flex;
+    gap: 8px;
+    top: 6%;
+    right: 9%;
+}
+
+.headset{
+    /* border: 1px solid black; */
+    position: absolute;
+    /* margin: 4px; */
+    padding: 6px;
+    top: 19%;
+    left: 46%;
+
+}
+
+ul{
+    list-style-type: none;
+    width: 350px;
+    margin: 0;
+    padding: 0;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-between;
+
+}
+
+li{
+    padding: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+}
+
+nav{
+    position: absolute;
+    top: 50%;
+    right: -15%;
+    /* margin-bottom: 0; */
+    transform: rotate(270deg);
+}
+
+li:hover{
+    font-weight: bold;
+    border-bottom: 3px solid black;
+}
+
+#number{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    border-left: 3px solid black;
+    padding-left: 15px;
+}
+
+#address{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 8px;
+}
+
+footer p{
+    margin: 0;
+    padding: 9px;
+    /* border: 1px solid black; */
+}
+
+footer{
+    position: absolute;
+    left: 4%;
+    bottom: 1%;
+    display: flex;
+    /* border: 1px solid black; */
+    width: 40%;
+    align-content: center;
+    justify-content: space-between;
+}
